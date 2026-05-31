@@ -1,0 +1,8 @@
+groq
+streamlit
+chromadb
+sentence-transformers
+pdfplumber
+plotly
+pandas
+streamlit-mermaid

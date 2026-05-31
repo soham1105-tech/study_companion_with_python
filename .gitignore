@@ -1,0 +1,5 @@
+config.py
+study_db/
+scores.db
+__pycache__/
+*.pyc
